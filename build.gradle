@@ -5,6 +5,12 @@ plugins {
 version = project.mod_version
 group = project.maven_group
 
+base {
+	// "sf_" prefix on the built jar filename (SkyFramework org identifier), independent of the
+	// mod id ("soulbound", registered in fabric.mod.json — left untouched).
+	archivesName = "sf_soulbound"
+}
+
 repositories {
 	// Add repositories to retrieve artifacts from in here.
 	// You should only use this when depending on other mods because
