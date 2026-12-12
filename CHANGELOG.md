@@ -2,6 +2,10 @@
 
 Generated from the real git history (newest first).
 
+## 2026-12-12
+- Extend .gitignore with standard Gradle/Fabric entries
+- Add project documentation and standard .gitignore
+
 ## 2026-10-27
 - Name the built jar sf_soulbound
 - Make Soulbound obtainable: add it to the vanilla obtainment tags
